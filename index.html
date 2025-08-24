@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Modern Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap" role="application" aria-label="Modern Calculator">
+    <div class="brand">
+      <h1>Modern Calculator</h1>
+      <div class="actions">
+        <div class="chip" id="copyBtn" title="Copy result">Copy</div>
+        <div class="chip" id="themeBtn" title="Toggle theme">Theme</div>
+      </div>
+    </div>
+
+    <div class="calc">
+      <div class="display" aria-live="polite">
+        <div class="prev" id="prev"></div>
+        <div class="curr" id="curr">0</div>
+      </div>
+      <div class="keys">
+        <button class="key danger" data-action="clear" aria-label="Clear">C</button>
+        <button class="key" data-action="sign" aria-label="Plus minus">±</button>
+        <button class="key" data-action="percent" aria-label="Percent">%</button>
+        <button class="key op" data-op="/">÷</button>
+
+        <button class="key" data-num>7</button>
+        <button class="key" data-num>8</button>
+        <button class="key" data-num>9</button>
+        <button class="key op" data-op="*">×</button>
+
+        <button class="key" data-num>4</button>
+        <button class="key" data-num>5</button>
+        <button class="key" data-num>6</button>
+        <button class="key op" data-op="-">−</button>
+
+        <button class="key" data-num>1</button>
+        <button class="key" data-num>2</button>
+        <button class="key" data-num>3</button>
+        <button class="key op" data-op="+">+</button>
+
+        <button class="key span-2" data-num>0</button>
+        <button class="key" data-dot>.</button>
+        <button class="key eq" data-action="equals">=</button>
+      </div>
+    </div>
+
+    <div class="footer">Keyboard: 0–9, + − × ÷, Enter =, Backspace ⌫, Esc clear</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
